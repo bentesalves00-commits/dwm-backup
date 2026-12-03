@@ -1,0 +1,8 @@
+*.o
+/dwm
+/dwm.backup*
+/dwm.original.c
+/relatorio
+/config.h.antes-*
+/config.h.backup-*
+/config.personal.h
